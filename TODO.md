@@ -1,0 +1,23 @@
+- ~~Labwork-Chain~~
+- Abnahmen Ansicht
+  - Ersatztermin geben
+    - Verfügbare Termine anzeigen
+  - Abnahmen erteilen
+- Studenten Suchen
+- Studenten Dashboard
+  - Anmeldungen zum Praktikum
+  - Terminansicht
+  - Bestandene Praktika
+  - Für bereits bestandene Praktika teilnehmen
+- Anzeigen von Notenhefte mit Evaluationsstatus
+  - Wiederverwendung des Studenten-Dashboards
+  - Abnahmen erteilen
+  - Ersatztermin geben
+- Mitarbeiter Dashboard
+- Praktika Evaluieren
+  - Evaluationsregeln definieren
+  - Ergebnisse der Evaluation anzeigen
+  - Praktikumsstatistik
+- Email Benachrichtigungen
+  - Praktikum bestanden, Gruppe verschoben, Termin verschoben, Allgemeine Ankündigung
+- Export von Praktikumsleistung (PSSO) und Teilnehmer (DB)
