@@ -14,6 +14,9 @@
   - Bestandene Praktika
   - Für bereits bestandene Praktika teilnehmen
 - Mitarbeiter Dashboard
+
+***
+
 - Anzeigen von Notenhefte mit Evaluationsstatus
   - Wiederverwendung des Studenten-Dashboards
   - Abnahmen erteilen
