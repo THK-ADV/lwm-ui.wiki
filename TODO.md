@@ -4,7 +4,6 @@
 - Studenten Notenheft
   - post
   - reschedule
-- Mitarbeiter Dashboard
 - Abnahmen Ansicht
   - Ersatztermin geben
     - Verfügbare Termine anzeigen
@@ -14,6 +13,7 @@
   - Terminansicht
   - Bestandene Praktika
   - Für bereits bestandene Praktika teilnehmen
+- Mitarbeiter Dashboard
 - Anzeigen von Notenhefte mit Evaluationsstatus
   - Wiederverwendung des Studenten-Dashboards
   - Abnahmen erteilen
