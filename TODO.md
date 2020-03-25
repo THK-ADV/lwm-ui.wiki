@@ -1,9 +1,9 @@
 - ~~Labwork-Chain~~
-- Studenten Suchen
-  - css
-- Studenten Notenheft
-  - overflow fixes
-  - post
+- ~~Studenten Suchen~~
+  - ~~css~~
+- ~~Studenten Notenheft~~
+  - ~~overflow fixes~~
+  - ~~post~~
   - reschedule
 - Abnahmen Ansicht
   - Ersatztermin geben
