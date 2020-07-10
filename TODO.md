@@ -5,10 +5,8 @@
   - ~~overflow fixes~~
   - ~~post~~
   - reschedule
-
-***
-
 - Abnahmen Ansicht
+  - Support für Rescheduled Teilnehmer
   - Ersatztermin geben
     - Verfügbare Termine anzeigen
   - ~~Abnahmen erteilen~~
@@ -20,17 +18,14 @@
 - Mitarbeiter Dashboard
   - Staffelpläne im Kalender anzeigen
   - Links zu Modulen, wo aktuell keine Praktika stattfinden (legacy support)
-
-***
-
 - Anzeigen von Notenhefte mit Evaluationsstatus
   - Wiederverwendung des Studenten-Dashboards
   - Abnahmen erteilen
   - Ersatztermin geben
 - Praktika Evaluieren
-  - Evaluationsregeln definieren
-  - Ergebnisse der Evaluation anzeigen
+  - ~~Evaluationsregeln definieren~~
+  - ~~Ergebnisse der Evaluation anzeigen~~
   - Praktikumsstatistik
-- Export von Praktikumsleistung (PSSO) und Teilnehmer (DB)
+- ~~Export von Praktikumsleistung (PSSO)~~ und Teilnehmer (DB)
 - Email Benachrichtigungen
   - Praktikum bestanden, Gruppe verschoben, Termin verschoben, Allgemeine Ankündigung
