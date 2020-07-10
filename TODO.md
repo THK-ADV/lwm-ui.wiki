@@ -18,6 +18,7 @@
   - Annotation für ein ReportCardEntry
   - type AnnotationSource = ReportCardEntry | ReportCardRescheduled | ReportCardRetry
   - type Annotation = AnnotationSource & String & User & DateTime
+  - UI in einer Tabelle mit expandable rows
 
 ***
 
