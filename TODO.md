@@ -2,12 +2,9 @@
 - Login-Screen an LWM anpassen
 - Studenten Dashboard
   - ~~Anmeldungen zum Praktikum~~
-  - Terminansicht im Kalender anzeigen
+  - ~~Terminansicht im Kalender anzeigen~~
   - Bestandene Praktika
   - ~~Für bereits bestandene Praktika teilnehmen~~
-- Mitarbeiter Dashboard
-  - Staffelpläne im Kalender anzeigen
-  - Links zu Modulen, wo aktuell keine Praktika stattfinden (legacy support)
 - Abnahmen Ansicht
   - Support für Rescheduled Teilnehmer
   - Ersatztermin geben
@@ -23,7 +20,9 @@
   - UI in einer Tabelle mit expandable rows
 
 ***
-
+- ~~Mitarbeiter Dashboard~~
+  - ~~Staffelpläne im Kalender anzeigen~~
+  - ~~Links zu Modulen, wo aktuell keine Praktika stattfinden (legacy support)~~ (droppped)
 - ~~Labwork-Chain~~
 - ~~Studenten Suchen~~
   - ~~css~~
