@@ -14,11 +14,11 @@
   - ~~Abnahmen erteilen~~
 - Studenten Dashboard
   - ~~Anmeldungen zum Praktikum~~
-  - ~~Terminansicht~~
+  - Terminansicht im Kalender anzeigen
   - Bestandene Praktika
   - ~~Für bereits bestandene Praktika teilnehmen~~
 - Mitarbeiter Dashboard
-  - ~~Staffelpläne anzeigen~~
+  - Staffelpläne im Kalender anzeigen
   - Links zu Modulen, wo aktuell keine Praktika stattfinden (legacy support)
 
 ***
