@@ -1,3 +1,5 @@
+- Page Titel auf *Praktikumstool TH Köln* setzen
+- Login-Screen an LWM anpassen
 - Studenten Dashboard
   - ~~Anmeldungen zum Praktikum~~
   - Terminansicht im Kalender anzeigen
