@@ -1,15 +1,3 @@
-- ~~Labwork-Chain~~
-- ~~Studenten Suchen~~
-  - ~~css~~
-- ~~Studenten Notenheft~~
-  - ~~overflow fixes~~
-  - ~~post~~
-  - reschedule
-- Abnahmen Ansicht
-  - Support für Rescheduled Teilnehmer
-  - Ersatztermin geben
-    - Verfügbare Termine anzeigen
-  - ~~Abnahmen erteilen~~
 - Studenten Dashboard
   - ~~Anmeldungen zum Praktikum~~
   - Terminansicht im Kalender anzeigen
@@ -18,6 +6,28 @@
 - Mitarbeiter Dashboard
   - Staffelpläne im Kalender anzeigen
   - Links zu Modulen, wo aktuell keine Praktika stattfinden (legacy support)
+- Abnahmen Ansicht
+  - Support für Rescheduled Teilnehmer
+  - Ersatztermin geben
+    - Verfügbare Termine anzeigen
+  - ~~Abnahmen erteilen~~
+- Rescheduled vs. Retry (Joker)
+  - ReportCardEntry 1 zu 0..1 Rescheduled & Retry
+- Annotation
+  - Für den Studenten sichtbar (message: String, author: User, timestamp: DateTime)
+  - Annotation für ein ReportCardEntry
+  - type AnnotationSource = ReportCardEntry | ReportCardRescheduled | ReportCardRetry
+  - type Annotation = AnnotationSource & String & User & DateTime
+
+***
+
+- ~~Labwork-Chain~~
+- ~~Studenten Suchen~~
+  - ~~css~~
+- ~~Studenten Notenheft~~
+  - ~~overflow fixes~~
+  - ~~post~~
+  - reschedule
 - Anzeigen von Notenhefte mit Evaluationsstatus
   - Wiederverwendung des Studenten-Dashboards
   - Abnahmen erteilen
